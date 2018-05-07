@@ -28,7 +28,7 @@ ALGORITHM HeapBottomUp(H [1..n])
 // by the bottom-up algorithm
 //Input: An array H [1..n] of orderable items
 //Output: A heap H [1..n]
-for i ← floor(n/2) **downto** 1 **do**
+for i ← floor(n/2) downto 1 do
     k ← i; v ← H [k]
     heap ← false
     while not heap and 2 ∗ k ≤ n do
