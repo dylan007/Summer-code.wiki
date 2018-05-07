@@ -105,5 +105,5 @@ If either of the above methods are used to implement the stack both insertion an
 
 ## Important Resourcses:
 * [https://www.geeksforgeeks.org/stack-data-structure/](https://www.geeksforgeeks.org/stack-data-structure/) (For Stacks)
-*  (For Linked Lists)
+* [https://www.geeksforgeeks.org/data-structures/linked-list/](https://www.geeksforgeeks.org/data-structures/linked-list/) (For Linked Lists)
 * [https://www.tutorialspoint.com/data_structures_algorithms/linked_list_algorithms.htm](https://www.tutorialspoint.com/data_structures_algorithms/linked_list_algorithms.htm) (For Linked Lists)
