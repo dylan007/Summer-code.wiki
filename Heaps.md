@@ -92,7 +92,7 @@ We illustrate the process by deleting the maximum value from a heap with element
 
 
 Additional Links:
-[Link 1](https://www.geeksforgeeks.org/binary-heap/)
-[Link 2](https://www.hackerearth.com/practice/data-structures/trees/heapspriority-queues/tutorial/)
-[Link 3](https://www.youtube.com/watch?v=t0Cq6tVNRBA)
-[Link 4](https://www.youtube.com/watch?v=B7hVxCmfPtM)
+* [Link 1](https://www.geeksforgeeks.org/binary-heap/)
+* [Link 2](https://www.hackerearth.com/practice/data-structures/trees/heapspriority-queues/tutorial/)
+* [Link 3](https://www.youtube.com/watch?v=t0Cq6tVNRBA)
+* [Link 4](https://www.youtube.com/watch?v=B7hVxCmfPtM)
