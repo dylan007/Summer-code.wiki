@@ -1,5 +1,5 @@
 # Introduction
-* [Rules and Topics](https://github.com/dylan007/Summer-code/wiki/Introduction)
+* [Rules and Topics](https://github.com/dylan007/Summer-code/wiki/Home)
 # Week 1
 * [Stacks](https://github.com/dylan007/Summer-code/wiki/Stacks)
 * [Queues](https://github.com/dylan007/Summer-code/wiki/Queues)
