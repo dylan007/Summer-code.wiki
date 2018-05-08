@@ -45,7 +45,7 @@ This algorithm constructs a heap from a given list of elements. The application 
 
 ![Bottom up illustration](https://i.imgur.com/xfysQYX.png)
 
-For a list of N elements, the complexity of constructing a heap out of it will be **O(N)**.
+For a list of N elements, the complexity of constructing a heap out of it will be [**O(N)**](https://www.geeksforgeeks.org/time-complexity-of-building-a-heap/).
 
 #### Heapifying
 
@@ -72,7 +72,7 @@ if largest != idx then
     swap the values at Arr[idx] and Arr[largest]
     MaxHeapify(Arr[1..N],largest)
 ```
-See the below illustration for better understanding of the heapification procedure. We call the heapification at the root node.
+See the below illustration for better understanding of the heapification procedure. We call the heapification at the root node. The time complexity of the Heapification algorithm is **O(log n)**.
 
 ![Heapification procedure](https://he-s3.s3.amazonaws.com/media/uploads/bb77134.jpg)
 
@@ -85,7 +85,7 @@ See the below illustration of this process as we insert a key **10** into a heap
 
 #### Deleting the maximum(root) element
 
-To delete the root or maximum element from a max heap, we swap the root with the last leaf node of the heap. Then we decrease the size of the heap by 1 and then call the heapify process on the modified heap at the root node (*idx = 1*).
+To delete the root or maximum element from a max heap, we swap the root with the last leaf node of the heap. Then we decrease the size of the heap by 1 and then call the heapify process on the modified heap at the root node (*idx = 1*). The time complexity for both insertion and deletion is **O(log n)**
 
 We illustrate the process by deleting the maximum value from a heap with elements **[9,8,6,2,5,1]** below.
 ![img](https://i.imgur.com/Qm8IySm.png)
