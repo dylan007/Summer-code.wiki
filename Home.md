@@ -6,3 +6,7 @@ We have 8 weeks of time to complete our topics and hence have decided to allocat
 * **_Set 2_** : Introduction to Graph Theory, DFS, BFS, Dijkstra
 * **_Set 3_** : Disjoint Set Union
 * **_Set 4_** : Binary Indexed tree and Segment Tree
+
+The links to the contests are:
+- Level 1 : https://www.hackerrank.com/iecse-summer-18-level-1
+- Level 2 : https://www.hackerrank.com/iecse-summer-18-level-2
