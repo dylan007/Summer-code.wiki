@@ -1,7 +1,11 @@
+![](https://www.w3schools.in/wp-content/uploads/2016/09/data-structure-queue-1.png)
+
 **Queue** is a linear data structure which follows a particular order in which operations are performed: **FIFO** (First in First Out) or **LILO** (Last in Last Out). What this means is that the element that is added first to the list will be deleted the first. The main operations performed on a queue are: 
 
 * **Enqueue**: Adds an item to the queue.
 * **Dequeue**: Deletes an item from the queue.
+
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Fifo_queue.png/350px-Fifo_queue.png)
 
 Fig: Enqueue and Dequeue
 
@@ -50,6 +54,8 @@ Following is the algorithm to implement a queue (We initialise front and rear as
 
 ### Example:
  
+![](https://www.studytonight.com/data-structures/images/implementation-of-queue.png)
+
 The **head** in above figure is **front** and **tail** is **rear**. 
 
 The main problem with above implementation is that the maximum number of elements a queue can have is equal to the size of the array and even if after deleting elements doesn’t change that. To counter this problem, we have a few solutions: 
@@ -100,6 +106,12 @@ The element that front points is to be deleted. Hence a temporary node is create
       endif
 
     end procedure
+
+### Example
+
+![](http://www.pateanu.ca/yorku/ITEC2610/ch16/images/queue_linked_list1.jpg)
+
+![](http://www.pateanu.ca/yorku/ITEC2610/ch16/images/queue_linked_list2.jpg)
 
 The main advantage of using linked list is that the queeue can grow and shrink according to the needs at runtime i.e the queue built will be dynamic.
 
