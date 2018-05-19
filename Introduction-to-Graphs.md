@@ -1,5 +1,5 @@
 
-Graphs are the one of the most important data structures in the domain of algorithms. Graph are used to solve a lot of important problems like networking, social connections, reducing costs on building roads, etc. For example Facebook uses graphs to implement the social network. They denote every person with a node in the graph and any edge between two nodes represent a friendship. A graph can be roughly put as a collection of nodes and edges. The edges signify relations between nodes in the graph. 
+Graphs are one of the most important data structures in the domain of algorithms. Graphs are used to solve a lot of important problems like networking, social connections, reducing costs on building roads, etc. For example, Facebook uses graphs to implement the social network. They denote every person with a node in the graph and an edge between two nodes represent a friendship. A graph can be roughly put as a collection of nodes and edges. The edges signify relations between nodes in the graph. 
 
 More formally, a graph is a structure amounting to a set of objects in which some pairs of the objects are in some sense related. These objects correspond to mathematical abstractions called _**vertices**_. The related pairs are called _**edges**_. The graph is represented as a set of vertices and edges. 
 
@@ -21,7 +21,7 @@ The class of graphs is classified into two different types of graphs,
 - **Undirected Graphs**
 - **Directed Graphs**
 
-_**Undirected**_ graphs have no specific direction in the edges. That is if $(u,v)$ exists in the edge set, then we can automatically assume that $(v.u)$ also exists. Whereas, in _**Directed**_ graphs, there are directions to the edges. That is, if $(u,v)$ exists in the edge set, then there exists an edges from the node $u$ to node $v$. 
+_**Undirected**_ graphs have no specific direction in the edges. That is if $(u,v)$ exists in the edge set, then we can automatically assume that $(v.u)$ also exists. Whereas, in _**Directed**_ graphs, there are directions to the edges. That is if $(u,v)$ exists in the edge set, then there exists an edge from the node $u$ to node $v$. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Undirected.svg/250px-Undirected.svg.png)  
 
@@ -38,15 +38,15 @@ Sometimes, edges are assigned values/weights. Those graphs are called _**Weighte
 The above is a weighted undirected graph. 
 
 ##Important Terminologies
-- **Loops** are defined as self edges or an edge which is of the form $(a,a)$ where $a$ is a node in the graph.
+- **Loops** are defined as self-edges or an edge which is of the form $(a, a)$ where $a$ is a node in the graph.
 
 - **Parallel Edges** are edges of the same type with the same end-vertices. 
 
 - **Degree** of a vertex is defined as the number of incident edges.
 
-- **In-Degree** is the number of incoming edges. It is defined only for a di-graph.
+- **In-Degree** is the number of incoming edges. It is defined only for a digraph.
 
-- **Out-Degree** is the number of outgoing edges. It is defined only for a di-graph.
+- **Out-Degree** is the number of outgoing edges. It is defined only for a digraph.
 
 - **Simple Graphs** are defined as the class of graphs that do not have loops or any parallel edges.
 
@@ -66,7 +66,7 @@ The above is a weighted undirected graph.
 
 - **Connected Graph** is a graph that has all the pairs of vertices connected, i.e, a path exists between any two nodes in the graph.
 
-- **Connected Component** is the maximal connected sub-graph of an unconnected graph.
+- **Connected Component** is the maximally connected sub-graph of an unconnected graph.
 
 - **Forest** is a graph without cycles.
 
