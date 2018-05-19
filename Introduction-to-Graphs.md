@@ -5,14 +5,14 @@ More formally, a graph is a structure amounting to a set of objects in which som
 
 ![](https://latex.codecogs.com/gif.latex?\dpi{150}&space;G&space;=&space;(V,E))
 
-where $V$ is the set of all vertices and $E$ is the set containing all the edges or the relations between pairs of nodes.
+where ``V`` is the set of all vertices and ``E`` is the set containing all the edges or the relations between pairs of nodes.
 
 ![](https://upload.wikimedia.org/wikipedia/commons/5/5b/6n-graf.svg)
 
 The above is a graph with six nodes and 7 edges. The sets will be,
 
-$V$ = {1,2,3,4,5,6}
-$E$ = {(1,2),(2,3),(3,4),(4,5),(5,1),(5,2),(4,6)}
+``V`` = {1,2,3,4,5,6}
+``E`` = {(1,2),(2,3),(3,4),(4,5),(5,1),(5,2),(4,6)}
 
 You'll notice that the edges contain the nodes in random order. Do the order of the nodes matter in determining the graph? Let's look at when it will and when it won't.
 
@@ -21,7 +21,7 @@ The class of graphs is classified into two different types of graphs,
 - **Undirected Graphs**
 - **Directed Graphs**
 
-_**Undirected**_ graphs have no specific direction in the edges. That is if $(u,v)$ exists in the edge set, then we can automatically assume that $(v.u)$ also exists. Whereas, in _**Directed**_ graphs, there are directions to the edges. That is if $(u,v)$ exists in the edge set, then there exists an edge from the node $u$ to node $v$. 
+_**Undirected**_ graphs have no specific direction in the edges. That is if ``(u,v)`` exists in the edge set, then we can automatically assume that ``(v.u)`` also exists. Whereas, in _**Directed**_ graphs, there are directions to the edges. That is if ``(u,v)`` exists in the edge set, then there exists an edge from the node ``u`` to node ``v``. 
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Undirected.svg/250px-Undirected.svg.png)  
 
@@ -38,7 +38,7 @@ Sometimes, edges are assigned values/weights. Those graphs are called _**Weighte
 The above is a weighted undirected graph. 
 
 ##Important Terminologies
-- **Loops** are defined as self-edges or an edge which is of the form $(a, a)$ where $a$ is a node in the graph.
+- **Loops** are defined as self-edges or an edge which is of the form ``(a, a)`` where ``a`` is a node in the graph.
 
 - **Parallel Edges** are edges of the same type with the same end-vertices. 
 
