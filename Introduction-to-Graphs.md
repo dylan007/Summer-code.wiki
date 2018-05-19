@@ -1,4 +1,3 @@
-# Introduction to Graphs
 
 Graphs are the one of the most important data structures in the domain of algorithms. Graph are used to solve a lot of important problems like networking, social connections, reducing costs on building roads, etc. For example Facebook uses graphs to implement the social network. They denote every person with a node in the graph and any edge between two nodes represent a friendship. A graph can be roughly put as a collection of nodes and edges. The edges signify relations between nodes in the graph. 
 
