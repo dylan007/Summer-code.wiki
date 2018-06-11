@@ -10,3 +10,5 @@
 * [Graph Traversals](https://github.com/dylan007/Summer-code/wiki/Graph-Traversals)
 * [Shortest Path Problem](https://github.com/dylan007/Summer-code/wiki/Shortest-Path-Problem)
 * [Resources for Graph Theory](https://github.com/dylan007/Summer-code/wiki/Resources-for-Graph-Theory)
+# Set 3
+* [Disjoint Set](https://github.com/dylan007/Summer-code/wiki/Disjoint-Set-Union)
