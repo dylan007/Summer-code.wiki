@@ -1,5 +1,6 @@
 # Introduction
 * [Rules and Topics](https://github.com/dylan007/Summer-code/wiki/Home)
+* [Introduction to Competitive Programming](https://github.com/dylan007/Summer-code/wiki/Introduction-to-Competitive-Programming)
 # Set 1
 * [Stacks](https://github.com/dylan007/Summer-code/wiki/Stacks)
 * [Queues](https://github.com/dylan007/Summer-code/wiki/Queues)
