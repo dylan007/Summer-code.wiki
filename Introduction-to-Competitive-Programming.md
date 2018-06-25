@@ -25,4 +25,4 @@ The key to improving yourself is practice. People chose different ways to do thi
 
 Start attempting contests. Codechef long contests are really good for beginners. Since this contest runs for ten days, you'll have enough time to research and find the right algorithms for the problems. Once you're confident, you can start attempting short contests on platforms like codeforces, codechef, etc. The most important time of a contest is after the contest. This is when you try solving the problems that you couldn't solve during the contest. This is called up solving. This is a very efficient way of learning new tricks, optimizations, and concepts. 
 
-A few of you have been asking for resources on standard topics. I think ![this](https://github.com/lnishan/awesome-competitive-programming) has pretty much everything you need. 
+A few of you have been asking for resources on standard topics. I think [this](https://github.com/lnishan/awesome-competitive-programming) and [this](https://www.codechef.com/certification/prepare) has pretty much everything you need. 
